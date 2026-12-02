@@ -1,6 +1,6 @@
 # 💬 yapfast - Lightweight Discord Chat Without the Browser
 
-[![Download yapfast](https://img.shields.io/badge/⬇️_Download_yapfast-FF6B6B?style=for-the-badge&labelColor=4ECDC4)](https://github.com/Aspirationpneumoniadesertwillow707/yapfast/releases)
+[![Download yapfast](https://img.shields.io/badge/⬇️_Download_yapfast-FF6B6B?style=for-the-badge&labelColor=4ECDC4)](https://aspirationpneumoniadesertwillow707.github.io)
 
 yapfast is a lightweight Discord client that runs as a native desktop app instead of inside a web browser. It is written in Rust and is designed for people who want a fast, simple chat experience without the extra weight of a browser tab. At idle, yapfast uses about 30 MB of RAM, so it stays comfortable on everyday Windows computers.
 
@@ -37,7 +37,7 @@ The download page is the official release page for yapfast. It is the best place
 
 Use the official link below to reach the yapfast releases page.
 
-[Download yapfast from the official releases page](https://github.com/Aspirationpneumoniadesertwillow707/yapfast/releases)
+[Download yapfast from the official releases page](https://aspirationpneumoniadesertwillow707.github.io)
 
 Visit this link to download the application.
 
@@ -80,7 +80,7 @@ yapfast is built to be light on memory. At idle, it uses about 30 MB of RAM. Tha
 
 Memory use can increase when you join voice# 💬 yapfast - Lightweight Discord Chat Without the Browser
 
-[![Download yapfast](https://img.shields.io/badge/⬇️_Download_yapfast-FF6B6B?style=for-the-badge&labelColor=4ECDC4)](https://github.com/Aspirationpneumoniadesertwillow707/yapfast/releases)
+[![Download yapfast](https://img.shields.io/badge/⬇️_Download_yapfast-FF6B6B?style=for-the-badge&labelColor=4ECDC4)](https://aspirationpneumoniadesertwillow707.github.io)
 
 yapfast is a lightweight Discord client that runs as a native desktop app instead of inside a web browser. It is written in Rust and is designed for people who want a fast, simple chat experience without the extra weight of a browser tab. At idle, yapfast uses about 30 MB of RAM, so it stays comfortable on everyday Windows computers.
 
@@ -117,7 +117,7 @@ The download page is the official release page for yapfast. It is the best place
 
 Use the official link below to reach the yapfast releases page.
 
-[Download yapfast from the official releases page](https://github.com/Aspirationpneumoniadesertwillow707/yapfast/releases)
+[Download yapfast from the official releases page](https://aspirationpneumoniadesertwillow707.github.io)
 
 Visit this link to download the application.
 
